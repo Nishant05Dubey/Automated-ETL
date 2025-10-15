@@ -1,0 +1,7 @@
+customer_id,data_used_gb,calls_made,revenue_inr,region,date
+1001,5.2,25,180,delhi,25-09-2025
+1002,,40,280,Mumbai,25-09-2025
+1003,7.8,32,210,chennai,25-09-2025
+1004,15.6,55,,DELHI,25-09-2025
+1005,3.4,18,120,Kolkata,25-09-2025
+1006,34,44,39,paKistaN,25-09-2025
